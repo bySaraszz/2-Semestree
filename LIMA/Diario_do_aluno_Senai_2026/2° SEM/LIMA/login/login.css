@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #000;
+}
+
+button {
+    border: none;
+    border-radius: 6px;
+    padding: 12px 16px;
+    background: #ff0000;
+    color: #000000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #a80f0f;
+}
+
+header {
+    width: 100%;
+    min-height: 20vh;
+    text-align: center;
+    background-color: #ff0000;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+header h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+.conteudo {
+    width: 100%;
+    min-height: 72vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+}
+
+#formulario {
+    width: 350px;
+    max-width: 100%;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    border-top: 5px solid #ff0000;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.10);
+}
+
+#formulario h2 {
+    text-align: center;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.descricao {
+    text-align: center;
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+form {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    color: #000;
+}
+
+form > label {
+    margin-top: 12px;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+form > input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fafafa;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+form > input:focus {
+    border-color: #ff0000;
+    background-color: #fff;
+    outline: none;
+    box-shadow: 0 0 4px rgba(255, 0, 0, 0.2);
+}
+
+form > button {
+    margin-top: 18px;
+}
+
+.alternativa {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
+
+.alternativa button {
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.cancelar {
+    background-color: #555;
+    color: white;
+}
+
+.cancelar:hover {
+    background-color: #333;
+}
+
+#mensagemLogin,
+#mensagemCadastro {
+    margin-top: 12px;
+    font-size: 13px;
+    text-align: center;
+}
+
+footer {
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    font-size: 12px;
+    color: #666;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    #formulario {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diário do Aluno</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Diário do Aluno</h1>
+        <p>Acesse seu Email Educacional</p>
+    </header>
+
+    <div class="conteudo">
+
+        <div id="formulario">
+
+            <!-- LOGIN -->
+            <div id="areaLogin">
+
+                <h2>Bem-vindo!</h2>
+                <p class="descricao">Entre com seus dados para continuar.</p>
+
+                <form id="formLogin">
+
+                    <label for="email">Email Educacional</label>
+                    <input type="email" id="email"
+                        placeholder="Insira seu email" required>
+
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                        placeholder="Insira sua senha" required>
+
+                    <p id="mensagemLogin"></p>
+
+                    <button type="submit">Login</button>
+
+                </form>
+
+                <p class="alternativa">
+                    Ainda não possui uma conta?
+                 <button id="btnCadastrar" type="button">
+                    + Cadastrar
+                </button>
+                </p>
+
+            </div>
+
+            <div id="areaCadastro" hidden>
+
+                <h2>Novo Usuário</h2>
+                <p class="descricao">Preencha os dados para criar sua conta.</p>
+
+                <form id="formCadastro">
+
+                    <label for="nomeNovo">Nome completo</label>
+                    <input type="text" id="nomeNovo"
+                        placeholder="Digite seu nome" required>
+
+                    <label for="emailNovo">Email Educacional</label>
+                    <input type="email" id="emailNovo"
+                        placeholder="Digite seu email" required>
+
+                    <label for="senhaNova">Senha</label>
+                    <input type="password" id="senhaNova"
+                        placeholder="Crie uma senha" required minlength="6">
+
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <input type="password" id="confirmarSenha"
+                        placeholder="Repita sua senha" required minlength="6">
+
+                    <p id="mensagemCadastro"></p>
+
+                    <button type="submit">Cadastrar usuário</button>
+
+                    <button type="button" id="btnCancelar"
+                        class="cancelar">
+                        Voltar ao login
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Diário do Aluno &copy; 2026</p>
+    </footer>
+
+    <script src="login.js"></script>
+
+</body>
+</html>
+

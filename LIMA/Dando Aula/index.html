@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vibresa Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>      
+        <!-- cabeçalho do site -->
+        <h1>Vibresa Store</h1> 
+        <!-- é o título principal da página -->
+        <p>Seu próximo jogo favorito está aqui!</p>
+    </header>
+
+    <main> 
+        <!-- representa o conteúdo principal da página -->
+
+        <h2>Jogo em destaque</h2>
+        <!-- Título da seção -->
+
+        <div class="jogo">
+            <!-- DIV = uma caixa/bloco para organizar elementos. 
+                class="jogo" dá um nome para essa caixa. Esse nome será usado no CSS. -->
+
+            <div class="imagem">
+                <img src="imagem.jpg" alt="Imagem do jogo">
+                <!-- src = caminho/nome da imagem  alt = descrição da imagem-->
+            </div>
+
+            <div class="informacoes">
+
+                <h2>Cyber World</h2>
+                <!-- Título da seção --> -->
+
+                <p>
+                    <!-- paragrafo -->
+                    Explore uma cidade futurista,
+                    enfrente inimigos e descubra novos mundos.
+                </p>
+
+                <div class="detalhes">
+                    <p>Nota: 4.8/5</p>
+                    <p>Gênero: Ação e aventura</p>
+                    <p>Jogadores: 1-4</p>
+                </div>
+                <!-- divisão de espaço -->
+
+                <h3>R$ 49,90</h3>
+                 <!-- Título da seção -->
+
+                <button id="botao" onclick="jogar()">
+                    Jogar agora
+                </button>
+
+                <p id="mensagem"></p>
+                <!-- paragrafo -->
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Game Zone - 2026</p>
+    </footer>
+    <!-- representa o rodapé do site -->
+
+
+    <script>
+        // Criamos uma função chamada "jogar". Essa função será executada quando o usuário clicar no botão "Jogar agora"
+
+        function jogar() {
+            // significa que estamos criando uma função
+
+            document.getElementById("mensagem").innerText =
+                "Jogo iniciado! Boa sorte!";
+                // getElementById procura um elemento pelo ID
+                // innerText muda o texto desse elemento
+
+            document.getElementById("botao").innerText =
+                "Jogo iniciado";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

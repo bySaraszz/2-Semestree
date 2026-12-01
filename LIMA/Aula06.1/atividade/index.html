@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastro</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="card">
+
+            <h1>Cadastro</h1>
+
+            <p>Preencha os dados abaixo</p>
+
+            <input
+                type="text"
+                id="nomeAluno"
+                placeholder="Nome do aluno"
+            >
+
+            <input
+                type="email"
+                id="emailAluno"
+                placeholder="E-mail"
+            >
+
+             <input
+                type="Matricula"
+                id="matricula"
+                placeholder="Matrícula"
+            >
+
+            <button id="salvarAluno">
+                Salvar
+            </button>
+
+        </div>
+        <div class="card">
+
+            <h1>Cadastro</h1>
+
+            <p>Preencha os dados abaixo</p>
+
+            <input
+                type="text"
+                id="nomeProfessor"
+                placeholder="Nome do aluno"
+            >
+
+            <input
+                type="email"
+                id="emailProfessor"
+                placeholder="E-mail"
+            >
+
+             <input
+                type="Matricula"
+                id="disciplina"
+                placeholder="Matrícula"
+            >
+
+            <button id="salvarProfessor">
+                Salvar
+            </button>
+
+        </div>
+
+      <div>
+        <div class="card tabela-container">
+
+            <h2>Cadastros</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Disciplina</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabelaAluno">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+<br><br/>
+            <div class="card tabela-container">
+
+            <h2>Cadastros</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Nome</th>
+                        <th>E-mail</th>
+                        <th>Matrícula
+                        </th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="tabelaProfessor">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+    </div>
+
+</body>
+
+</html>

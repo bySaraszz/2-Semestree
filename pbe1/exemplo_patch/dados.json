@@ -1,0 +1,21 @@
+[
+    {
+        "id": 1,
+        "nome": "Fulano da Silva",
+        "telefone": "(11)1111-1111",
+        "email": "fulano.silva@gmail.com"
+    },
+    {
+        "id": 2,
+        "nome": "Beltrano da Silva",
+        "telefone": "(11)2222-2222",
+        "email": "beltrano.silva@gmail.com"
+    },
+    {
+        "id": 3,
+        "nome": "ciclano da Silva",
+        "telefone": "(11)3333-3333",
+        "email": "ciclano.silva@gmail.com"
+    }
+
+]
